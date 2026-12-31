@@ -20,10 +20,10 @@
   "license": "MIT",
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.6.10",
-    "astro": "^7.5.0",
+    "@biomejs/biome": "^2.6.12",
+    "astro": "^7.5.3",
     "cspell": "^10.7.0",
-    "knip": "^6.55.0",
+    "knip": "^6.59.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
